@@ -7,3 +7,11 @@ Put lumina.exe in a new folder, run it, select your game folder and you can now 
 - interface customization
 - custom title, description and image icons for your mods
 - more features coming soon
+
+## How to Build
+
+Install the dependencies and build using the included `.spec` file:
+
+```bash
+pip install -r requirements.txt
+python -m PyInstaller --noconfirm --clean Lumina.spec
