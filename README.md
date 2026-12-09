@@ -8,6 +8,10 @@ Put lumina.exe in a new folder, run it, select your game folder and you can now 
 - custom title, description and image icons for your mods
 - more features coming soon
 
+##How to use
+Download from the Releases tab, put the .exe in an empty folder and run it
+
+
 ## How to Build
 
 Install the dependencies and build using the included `.spec` file:
